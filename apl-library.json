@@ -3,7 +3,7 @@
  "package": "anybadge",
  "version": "1.0.0",
  "title": "مكتبة anybadge للغة APL",
- "description": "مكتبة anybadge للغة APL. كلمات عربية للغة APL تلف حزمة anybadge.",
+ "description": "توليد شارات المشاريع بأسماء عربية: كتابة الشارة وضبط عرض نصها.",
  "entry": "anybadge_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
